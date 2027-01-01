@@ -174,9 +174,9 @@ Daily one-step volatility forecasts benchmarked with Mincer–Zarnowitz calibrat
 ## 🛰️ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Released `v2.1.0` in [`abhijeetgupta02/GROVE`](https://github.com/abhijeetgupta02/GROVE)
+- _Recent public activity will appear here._
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_
 <!--END_SECTION:activity-->
 
 ---
